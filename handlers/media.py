@@ -14,3 +14,4 @@ async def get_photo(message: Message):
 @router.message(F.sticker)
 async def command_sticker(message: Message):
     await message.answer_sticker(message.sticker.file_id)
+
