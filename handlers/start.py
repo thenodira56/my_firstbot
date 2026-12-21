@@ -1,13 +1,14 @@
 from aiogram import Router, F
 from aiogram.types import Message
 from datetime import datetime
+from keyboards.reply import main_menu
 from aiogram.filters.command import CommandStart, Command
 
 router = Router()
 
 @router.message(CommandStart())
 async def command_start(message: Message):
-    await message.answer("Assalomu alaykum")
+    await message.answer("Assalomu alaykum", reply_markup=main_menu)
 
 
 @router.message(Command("help"))
